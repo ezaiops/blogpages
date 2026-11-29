@@ -117,8 +117,8 @@ FAVICON = (
 )
 
 BEACON = (
-    '<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
-    'data-cf-beacon=\'{"token": "4bbeee48cff340fe9ae88884f763f334"}\'></script>'
+    '<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
+    'data-cf-beacon=\'{"token": "9544f3e1d8684b0599bb2450d7be5e7f"}\'></script>'
 )
 
 TEMPLATE = Template("""<!DOCTYPE html>
