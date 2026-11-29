@@ -17,7 +17,7 @@ BASE = "https://ezaiops.com"
 POST = os.path.join(DOCS, "posts", "understanding-agent-traces", "index.html")
 
 STYLE = re.search(r"<style>.*?</style>", io.open(POST, encoding="utf-8").read(), re.S).group(0)
-ANALYTICS = """<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9544f3e1d8684b0599bb2450d7be5e7f"}'></script>
+ANALYTICS = """<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9544f3e1d8684b0599bb2450d7be5e7f", "version": "1"}'></script>
 """
 
 FAVICON = ('<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' '

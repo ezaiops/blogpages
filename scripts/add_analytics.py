@@ -22,7 +22,7 @@ DOCS = os.path.join(ROOT, "docs")
 # One token covers both ezaiops.com and tools.ezaiops.com; Cloudflare reports
 # them separately by request host.
 BEACON = ('<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" '
-          'data-cf-beacon=\'{"token": "9544f3e1d8684b0599bb2450d7be5e7f"}\'></script>\n')
+          'data-cf-beacon=\'{"token": "9544f3e1d8684b0599bb2450d7be5e7f", "version": "1"}\'></script>\n')
 
 
 def main():
